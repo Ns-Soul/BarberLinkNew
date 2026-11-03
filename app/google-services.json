@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864103887629",
+    "project_id": "barberlinknew",
+    "storage_bucket": "barberlinknew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864103887629:android:fc1a73c43b657a5db47644",
+        "android_client_info": {
+          "package_name": "com.example.barberlinknew"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOLHxZPP_7nMGQs-JKecgIMAthIHu7S54"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

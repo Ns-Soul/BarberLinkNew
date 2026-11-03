@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BarberLinkNew" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/bl_gold</item>
+        <item name="colorOnPrimary">@color/bl_black</item>
+        <item name="colorSecondary">@color/bl_gold_light</item>
+        <item name="colorSecondaryContainer">@color/bl_gold_dark</item>
+        <item name="colorOnSecondaryContainer">@color/bl_gold</item>
+        <item name="colorSurface">@color/bl_surface</item>
+        <item name="colorOnSurface">@color/bl_text</item>
+        <item name="colorOnSurfaceVariant">@color/bl_text_muted</item>
+        <item name="colorOutline">@color/bl_outline</item>
+        <item name="colorError">@color/bl_error</item>
+        <item name="android:colorBackground">@color/bl_black</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@color/bl_black</item>
+        <item name="android:navigationBarColor">@color/bl_black</item>
+    </style>
+
+    <style name="Widget.BarberLink.Field" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/bl_gold</item>
+        <item name="hintTextColor">@color/bl_gold</item>
+        <item name="boxBackgroundColor">@color/bl_surface</item>
+        <item name="android:layout_marginTop">14dp</item>
+    </style>
+
+    <style name="Widget.BarberLink.GoldButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/bl_gold</item>
+        <item name="android:textColor">@color/bl_black</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">58dp</item>
+    </style>
+</resources>

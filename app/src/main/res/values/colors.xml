@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bl_black">#0E0E10</color>
+    <color name="bl_surface">#1A1A1D</color>
+    <color name="bl_surface_2">#232327</color>
+    <color name="bl_outline">#3A3A3F</color>
+    <color name="bl_gold">#C9A45C</color>
+    <color name="bl_gold_light">#E3C88A</color>
+    <color name="bl_gold_dark">#2E2718</color>
+    <color name="bl_text">#F5F2EA</color>
+    <color name="bl_text_muted">#9A968C</color>
+    <color name="bl_error">#E57373</color>
+</resources>
